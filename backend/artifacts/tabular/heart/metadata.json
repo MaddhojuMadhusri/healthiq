@@ -1,0 +1,115 @@
+{
+  "key": "heart",
+  "title": "Heart Disease Risk (UCI Cleveland Dataset)",
+  "best_model": "random_forest",
+  "metrics": {
+    "random_forest": {
+      "accuracy": 0.918,
+      "precision": 0.871,
+      "recall": 0.9643,
+      "f1": 0.9153,
+      "roc_auc": 0.9567
+    },
+    "xgboost": {
+      "accuracy": 0.8852,
+      "precision": 0.8182,
+      "recall": 0.9643,
+      "f1": 0.8852,
+      "roc_auc": 0.9502
+    }
+  },
+  "features": [
+    {
+      "name": "age",
+      "label": "Age",
+      "min": 29.0,
+      "max": 77.0,
+      "default": 56.0
+    },
+    {
+      "name": "sex",
+      "label": "Sex",
+      "min": 0.0,
+      "max": 1.0,
+      "default": 1.0
+    },
+    {
+      "name": "cp",
+      "label": "Cp",
+      "min": 1.0,
+      "max": 4.0,
+      "default": 3.0
+    },
+    {
+      "name": "trestbps",
+      "label": "Trestbps",
+      "min": 94.0,
+      "max": 200.0,
+      "default": 130.0
+    },
+    {
+      "name": "chol",
+      "label": "Chol",
+      "min": 126.0,
+      "max": 564.0,
+      "default": 241.0
+    },
+    {
+      "name": "fbs",
+      "label": "Fbs",
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+    },
+    {
+      "name": "restecg",
+      "label": "Restecg",
+      "min": 0.0,
+      "max": 2.0,
+      "default": 1.0
+    },
+    {
+      "name": "thalach",
+      "label": "Thalach",
+      "min": 71.0,
+      "max": 202.0,
+      "default": 153.0
+    },
+    {
+      "name": "exang",
+      "label": "Exang",
+      "min": 0.0,
+      "max": 1.0,
+      "default": 0.0
+    },
+    {
+      "name": "oldpeak",
+      "label": "Oldpeak",
+      "min": 0.0,
+      "max": 6.2,
+      "default": 0.8
+    },
+    {
+      "name": "slope",
+      "label": "Slope",
+      "min": 1.0,
+      "max": 3.0,
+      "default": 2.0
+    },
+    {
+      "name": "ca",
+      "label": "Ca",
+      "min": 0.0,
+      "max": 3.0,
+      "default": 0.0
+    },
+    {
+      "name": "thal",
+      "label": "Thal",
+      "min": 3.0,
+      "max": 7.0,
+      "default": 3.0
+    }
+  ],
+  "samples": 303
+}

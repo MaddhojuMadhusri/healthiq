@@ -1,0 +1,80 @@
+{
+  "key": "diabetes",
+  "title": "Diabetes Risk (Pima Indians Clinical Dataset)",
+  "best_model": "random_forest",
+  "metrics": {
+    "random_forest": {
+      "accuracy": 0.7273,
+      "precision": 0.5857,
+      "recall": 0.7593,
+      "f1": 0.6613,
+      "roc_auc": 0.8331
+    },
+    "xgboost": {
+      "accuracy": 0.7338,
+      "precision": 0.6226,
+      "recall": 0.6111,
+      "f1": 0.6168,
+      "roc_auc": 0.83
+    }
+  },
+  "features": [
+    {
+      "name": "pregnancies",
+      "label": "Pregnancies",
+      "min": 0.0,
+      "max": 17.0,
+      "default": 3.0
+    },
+    {
+      "name": "glucose",
+      "label": "Glucose",
+      "min": 44.0,
+      "max": 199.0,
+      "default": 117.0
+    },
+    {
+      "name": "blood_pressure",
+      "label": "Blood Pressure",
+      "min": 24.0,
+      "max": 122.0,
+      "default": 72.0
+    },
+    {
+      "name": "skin_thickness",
+      "label": "Skin Thickness",
+      "min": 7.0,
+      "max": 99.0,
+      "default": 29.0
+    },
+    {
+      "name": "insulin",
+      "label": "Insulin",
+      "min": 14.0,
+      "max": 846.0,
+      "default": 125.0
+    },
+    {
+      "name": "bmi",
+      "label": "Bmi",
+      "min": 18.2,
+      "max": 67.1,
+      "default": 32.3
+    },
+    {
+      "name": "diabetes_pedigree",
+      "label": "Diabetes Pedigree",
+      "min": 0.078,
+      "max": 2.42,
+      "default": 0.372
+    },
+    {
+      "name": "age",
+      "label": "Age",
+      "min": 21.0,
+      "max": 81.0,
+      "default": 29.0
+    }
+  ],
+  "samples": 768
+}

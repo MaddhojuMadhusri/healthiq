@@ -1,0 +1,18 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+pyjwt
+python-multipart
+email-validator
+pillow
+requests
+numpy
+pandas
+scikit-learn
+xgboost
+shap
+joblib
+torch==2.5.1+cpu
+torchvision==0.20.1+cpu

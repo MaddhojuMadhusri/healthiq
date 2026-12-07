@@ -1,0 +1,444 @@
+{
+  "diabetes": {
+    "key": "diabetes",
+    "title": "Diabetes Risk (Pima Indians Clinical Dataset)",
+    "best_model": "random_forest",
+    "metrics": {
+      "random_forest": {
+        "accuracy": 0.7273,
+        "precision": 0.5857,
+        "recall": 0.7593,
+        "f1": 0.6613,
+        "roc_auc": 0.8331
+      },
+      "xgboost": {
+        "accuracy": 0.7338,
+        "precision": 0.6226,
+        "recall": 0.6111,
+        "f1": 0.6168,
+        "roc_auc": 0.83
+      }
+    },
+    "features": [
+      {
+        "name": "pregnancies",
+        "label": "Pregnancies",
+        "min": 0.0,
+        "max": 17.0,
+        "default": 3.0
+      },
+      {
+        "name": "glucose",
+        "label": "Glucose",
+        "min": 44.0,
+        "max": 199.0,
+        "default": 117.0
+      },
+      {
+        "name": "blood_pressure",
+        "label": "Blood Pressure",
+        "min": 24.0,
+        "max": 122.0,
+        "default": 72.0
+      },
+      {
+        "name": "skin_thickness",
+        "label": "Skin Thickness",
+        "min": 7.0,
+        "max": 99.0,
+        "default": 29.0
+      },
+      {
+        "name": "insulin",
+        "label": "Insulin",
+        "min": 14.0,
+        "max": 846.0,
+        "default": 125.0
+      },
+      {
+        "name": "bmi",
+        "label": "Bmi",
+        "min": 18.2,
+        "max": 67.1,
+        "default": 32.3
+      },
+      {
+        "name": "diabetes_pedigree",
+        "label": "Diabetes Pedigree",
+        "min": 0.078,
+        "max": 2.42,
+        "default": 0.372
+      },
+      {
+        "name": "age",
+        "label": "Age",
+        "min": 21.0,
+        "max": 81.0,
+        "default": 29.0
+      }
+    ],
+    "samples": 768
+  },
+  "breast_cancer": {
+    "key": "breast_cancer",
+    "title": "Breast Cancer Risk (Wisconsin Diagnostic Dataset)",
+    "best_model": "random_forest",
+    "metrics": {
+      "random_forest": {
+        "accuracy": 0.9386,
+        "precision": 0.907,
+        "recall": 0.9286,
+        "f1": 0.9176,
+        "roc_auc": 0.9861
+      },
+      "xgboost": {
+        "accuracy": 0.9386,
+        "precision": 0.907,
+        "recall": 0.9286,
+        "f1": 0.9176,
+        "roc_auc": 0.9759
+      }
+    },
+    "features": [
+      {
+        "name": "mean_radius",
+        "label": "Mean Radius",
+        "min": 6.981,
+        "max": 28.11,
+        "default": 13.37
+      },
+      {
+        "name": "mean_texture",
+        "label": "Mean Texture",
+        "min": 9.71,
+        "max": 39.28,
+        "default": 18.84
+      },
+      {
+        "name": "mean_perimeter",
+        "label": "Mean Perimeter",
+        "min": 43.79,
+        "max": 188.5,
+        "default": 86.24
+      },
+      {
+        "name": "mean_area",
+        "label": "Mean Area",
+        "min": 143.5,
+        "max": 2501.0,
+        "default": 551.1
+      },
+      {
+        "name": "mean_smoothness",
+        "label": "Mean Smoothness",
+        "min": 0.053,
+        "max": 0.163,
+        "default": 0.096
+      },
+      {
+        "name": "mean_compactness",
+        "label": "Mean Compactness",
+        "min": 0.019,
+        "max": 0.345,
+        "default": 0.093
+      },
+      {
+        "name": "mean_concavity",
+        "label": "Mean Concavity",
+        "min": 0.0,
+        "max": 0.427,
+        "default": 0.062
+      },
+      {
+        "name": "mean_concave_points",
+        "label": "Mean Concave Points",
+        "min": 0.0,
+        "max": 0.201,
+        "default": 0.034
+      },
+      {
+        "name": "mean_symmetry",
+        "label": "Mean Symmetry",
+        "min": 0.106,
+        "max": 0.304,
+        "default": 0.179
+      },
+      {
+        "name": "mean_fractal_dimension",
+        "label": "Mean Fractal Dimension",
+        "min": 0.05,
+        "max": 0.097,
+        "default": 0.062
+      }
+    ],
+    "samples": 569
+  },
+  "heart": {
+    "key": "heart",
+    "title": "Heart Disease Risk (UCI Cleveland Dataset)",
+    "best_model": "random_forest",
+    "metrics": {
+      "random_forest": {
+        "accuracy": 0.918,
+        "precision": 0.871,
+        "recall": 0.9643,
+        "f1": 0.9153,
+        "roc_auc": 0.9567
+      },
+      "xgboost": {
+        "accuracy": 0.8852,
+        "precision": 0.8182,
+        "recall": 0.9643,
+        "f1": 0.8852,
+        "roc_auc": 0.9502
+      }
+    },
+    "features": [
+      {
+        "name": "age",
+        "label": "Age",
+        "min": 29.0,
+        "max": 77.0,
+        "default": 56.0
+      },
+      {
+        "name": "sex",
+        "label": "Sex",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "cp",
+        "label": "Cp",
+        "min": 1.0,
+        "max": 4.0,
+        "default": 3.0
+      },
+      {
+        "name": "trestbps",
+        "label": "Trestbps",
+        "min": 94.0,
+        "max": 200.0,
+        "default": 130.0
+      },
+      {
+        "name": "chol",
+        "label": "Chol",
+        "min": 126.0,
+        "max": 564.0,
+        "default": 241.0
+      },
+      {
+        "name": "fbs",
+        "label": "Fbs",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+      },
+      {
+        "name": "restecg",
+        "label": "Restecg",
+        "min": 0.0,
+        "max": 2.0,
+        "default": 1.0
+      },
+      {
+        "name": "thalach",
+        "label": "Thalach",
+        "min": 71.0,
+        "max": 202.0,
+        "default": 153.0
+      },
+      {
+        "name": "exang",
+        "label": "Exang",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 0.0
+      },
+      {
+        "name": "oldpeak",
+        "label": "Oldpeak",
+        "min": 0.0,
+        "max": 6.2,
+        "default": 0.8
+      },
+      {
+        "name": "slope",
+        "label": "Slope",
+        "min": 1.0,
+        "max": 3.0,
+        "default": 2.0
+      },
+      {
+        "name": "ca",
+        "label": "Ca",
+        "min": 0.0,
+        "max": 3.0,
+        "default": 0.0
+      },
+      {
+        "name": "thal",
+        "label": "Thal",
+        "min": 3.0,
+        "max": 7.0,
+        "default": 3.0
+      }
+    ],
+    "samples": 303
+  },
+  "kidney": {
+    "key": "kidney",
+    "title": "Chronic Kidney Disease (UCI CKD Dataset)",
+    "best_model": "random_forest",
+    "metrics": {
+      "random_forest": {
+        "accuracy": 0.9875,
+        "precision": 1.0,
+        "recall": 0.98,
+        "f1": 0.9899,
+        "roc_auc": 0.9993
+      },
+      "xgboost": {
+        "accuracy": 0.975,
+        "precision": 0.98,
+        "recall": 0.98,
+        "f1": 0.98,
+        "roc_auc": 0.9993
+      }
+    },
+    "features": [
+      {
+        "name": "rc",
+        "label": "Rc",
+        "min": 2.1,
+        "max": 8.0,
+        "default": 4.8
+      },
+      {
+        "name": "sc",
+        "label": "Sc",
+        "min": 0.4,
+        "max": 76.0,
+        "default": 1.3
+      },
+      {
+        "name": "pcv",
+        "label": "Pcv",
+        "min": 9.0,
+        "max": 54.0,
+        "default": 40.0
+      },
+      {
+        "name": "sg",
+        "label": "Sg",
+        "min": 1.005,
+        "max": 1.025,
+        "default": 1.02
+      },
+      {
+        "name": "hemo",
+        "label": "Hemo",
+        "min": 3.1,
+        "max": 17.8,
+        "default": 12.65
+      }
+    ],
+    "samples": 400
+  },
+  "liver": {
+    "key": "liver",
+    "title": "Liver Disease Risk (UCI Indian Liver Patient Dataset)",
+    "best_model": "random_forest",
+    "metrics": {
+      "random_forest": {
+        "accuracy": 0.7692,
+        "precision": 0.8684,
+        "recall": 0.7952,
+        "f1": 0.8302,
+        "roc_auc": 0.797
+      },
+      "xgboost": {
+        "accuracy": 0.7094,
+        "precision": 0.7526,
+        "recall": 0.8795,
+        "f1": 0.8111,
+        "roc_auc": 0.7636
+      }
+    },
+    "features": [
+      {
+        "name": "age",
+        "label": "Age",
+        "min": 4.0,
+        "max": 90.0,
+        "default": 45.0
+      },
+      {
+        "name": "gender",
+        "label": "Gender",
+        "min": 0.0,
+        "max": 1.0,
+        "default": 1.0
+      },
+      {
+        "name": "total_bilirubin",
+        "label": "Total Bilirubin",
+        "min": 0.4,
+        "max": 75.0,
+        "default": 1.0
+      },
+      {
+        "name": "direct_bilirubin",
+        "label": "Direct Bilirubin",
+        "min": 0.1,
+        "max": 19.7,
+        "default": 0.3
+      },
+      {
+        "name": "alkaline_phosphotase",
+        "label": "Alkaline Phosphotase",
+        "min": 63.0,
+        "max": 2110.0,
+        "default": 208.0
+      },
+      {
+        "name": "alamine_aminotransferase",
+        "label": "Alamine Aminotransferase",
+        "min": 10.0,
+        "max": 2000.0,
+        "default": 35.0
+      },
+      {
+        "name": "aspartate_aminotransferase",
+        "label": "Aspartate Aminotransferase",
+        "min": 10.0,
+        "max": 4929.0,
+        "default": 42.0
+      },
+      {
+        "name": "total_proteins",
+        "label": "Total Proteins",
+        "min": 2.7,
+        "max": 9.6,
+        "default": 6.6
+      },
+      {
+        "name": "albumin",
+        "label": "Albumin",
+        "min": 0.9,
+        "max": 5.5,
+        "default": 3.1
+      },
+      {
+        "name": "albumin_globulin_ratio",
+        "label": "Albumin Globulin Ratio",
+        "min": 0.3,
+        "max": 2.8,
+        "default": 0.93
+      }
+    ],
+    "samples": 583
+  }
+}

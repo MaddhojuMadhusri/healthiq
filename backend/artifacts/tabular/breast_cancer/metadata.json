@@ -1,0 +1,94 @@
+{
+  "key": "breast_cancer",
+  "title": "Breast Cancer Risk (Wisconsin Diagnostic Dataset)",
+  "best_model": "random_forest",
+  "metrics": {
+    "random_forest": {
+      "accuracy": 0.9386,
+      "precision": 0.907,
+      "recall": 0.9286,
+      "f1": 0.9176,
+      "roc_auc": 0.9861
+    },
+    "xgboost": {
+      "accuracy": 0.9386,
+      "precision": 0.907,
+      "recall": 0.9286,
+      "f1": 0.9176,
+      "roc_auc": 0.9759
+    }
+  },
+  "features": [
+    {
+      "name": "mean_radius",
+      "label": "Mean Radius",
+      "min": 6.981,
+      "max": 28.11,
+      "default": 13.37
+    },
+    {
+      "name": "mean_texture",
+      "label": "Mean Texture",
+      "min": 9.71,
+      "max": 39.28,
+      "default": 18.84
+    },
+    {
+      "name": "mean_perimeter",
+      "label": "Mean Perimeter",
+      "min": 43.79,
+      "max": 188.5,
+      "default": 86.24
+    },
+    {
+      "name": "mean_area",
+      "label": "Mean Area",
+      "min": 143.5,
+      "max": 2501.0,
+      "default": 551.1
+    },
+    {
+      "name": "mean_smoothness",
+      "label": "Mean Smoothness",
+      "min": 0.053,
+      "max": 0.163,
+      "default": 0.096
+    },
+    {
+      "name": "mean_compactness",
+      "label": "Mean Compactness",
+      "min": 0.019,
+      "max": 0.345,
+      "default": 0.093
+    },
+    {
+      "name": "mean_concavity",
+      "label": "Mean Concavity",
+      "min": 0.0,
+      "max": 0.427,
+      "default": 0.062
+    },
+    {
+      "name": "mean_concave_points",
+      "label": "Mean Concave Points",
+      "min": 0.0,
+      "max": 0.201,
+      "default": 0.034
+    },
+    {
+      "name": "mean_symmetry",
+      "label": "Mean Symmetry",
+      "min": 0.106,
+      "max": 0.304,
+      "default": 0.179
+    },
+    {
+      "name": "mean_fractal_dimension",
+      "label": "Mean Fractal Dimension",
+      "min": 0.05,
+      "max": 0.097,
+      "default": 0.062
+    }
+  ],
+  "samples": 569
+}
